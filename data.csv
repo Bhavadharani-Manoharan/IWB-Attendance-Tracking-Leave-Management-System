@@ -1,0 +1,11 @@
+email,name,dob,mobile_number,reg_id,assigned_staff,attendance
+student1@example.com,Aarav Sharma,2002-05-15,9876000001,STU001,STAFF002,85
+student2@example.com,Emily Davis,2001-08-20,9876000002,STU002,STAFF004,90
+student3@example.com,Liam Wilson,2003-02-10,9876000003,STU003,STAFF007,78
+student4@example.com,Sophia Martinez,2002-09-05,9876000004,STU004,STAFF009,88
+student5@example.com,Ethan Brown,2001-11-25,9876000005,STU005,STAFF002,92
+student6@example.com,Ava Thomas,2002-07-18,9876000006,STU006,STAFF004,80
+student7@example.com,Noah Walker,2003-01-30,9876000007,STU007,STAFF007,75
+student8@example.com,Isabella Lewis,2001-12-22,9876000008,STU008,STAFF009,95
+student9@example.com,Lucas Hall,2002-06-14,9876000009,STU009,STAFF002,89
+student10@example.com,Mia Allen,2003-04-08,9876000010,STU010,STAFF004,82

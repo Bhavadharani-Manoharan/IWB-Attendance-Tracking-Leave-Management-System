@@ -1,0 +1,487 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}My Site{% endblock %}</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'css/header.css' %}">
+</head>
+
+<body>    
+    <div class="landing-header">
+        <div id="block44118" class="block-wrapper block-html">
+            <section class="landing-block g-pl-0 g-pr-0 g-mt-auto g-pb-auto g-pt-auto" style="--bg: ;--bg-url: ;--bg-url-2x: ;--bg-overlay: ;--bg-size: ;--bg-attachment: ;background-image: ;">            
+                <style>
+                    body{
+                        margin: 0;
+                        font-family: Arial, Helvetica, sans-serif;
+                    }
+                    .topnav{
+                        overflow: hidden;
+                        background-color: #333;
+                    }
+                    .topnav a{
+                        float: right;
+                        display: block;
+                        color: #f2f2f2;
+                        text-align: center;
+                        padding: 6px 8px;
+                        text-decoration: none;
+                        font-size: 12px;
+                    }
+                    .topnav a:hover{
+                        background-color: #ddd;
+                        color: black;
+                    }
+                    .topnav a.active{
+                        background-color: #F5A000;
+                        color: white;
+                        padding-right: 140px
+                    }
+                    .topnav .icon{
+                        display: none;
+                    }
+                    #celogo.topnav{
+                        background-color: #fff;
+                    }
+                    .topnav a{
+                        float: right;
+                    }
+                    .topnav a:hover{
+                        background-color: #fff;
+                        color: black;
+                    }
+                    .topnav-right{
+                        float: right;
+                    }
+                    .fit-image{
+                        width: 100%;
+                        object-fit: cover;
+                    }
+                    #cecode{
+                        text-align: center;
+                        text-decoration: blink;
+                        font-weight: bolder;
+                        font-size: x-large;
+                        font-style: normal;
+                        font-family: monospace;
+                        color: black;
+                        align-content: center;
+                    }
+                    @media screen and (max-width: 600px){
+                        .topnav a{
+                            display: none;
+                        }
+                        .topnav a.icon{
+                            float: right;
+                            display: block;
+                        }
+                        #celogo .topnav-right{
+                            display: none;
+                        }
+                    }
+                    @media screen and (max-width: 600px){
+                        .topnav.responsive{
+                            position: relative;
+                        }
+                        .topnav.responsive .icon{
+                            position: absolute;
+                            right: 0;
+                            top: 0;
+                        }
+                        .topnav.responsive a{
+                            float: none;
+                            display: block;
+                            text-align: left;
+                        }
+                        #celogo .topnav-right{
+                            display: none;
+                        }
+                    }
+                    @media all and (max-width: 640px){
+                        #celogo 
+                        .top-nav{
+                            background-color: white;
+                            display: block;
+                            .fit-image{
+                                width: 100%;
+                                object-fit: cover;
+                            }
+                            .topnav-right{
+                                display: none;
+                            }
+                            #celogo .topnav-right{
+                                display: none;
+                            }
+                            .topnav1{
+                                background-color: #F0BD34;
+                            }
+                            .topnav1 a{
+                                float: right;
+                                display: block;
+                                background-color: #F0BD34;
+                                color: black;
+                                text-align: center;
+                                padding: 6px 8px;
+                                text-decoration: none;
+                                font-size: 12px;
+                            }
+                            .topnav1 a:hover{
+                                background-color: #000000;
+                                color: #ffffff;
+                                padding: 6px 8px;
+                            }
+                            .topnav1 a.active{
+                                background-color: #000000;
+                                padding: 6px 8px;
+                                color: white;
+                                padding-right: 140px
+                            }
+                        }
+                    }    
+                        #myUl1{
+                            display: flex;
+                            background: #FFFFFF;
+                            padding: 10px;
+                            color: #000000;
+                        }
+                        #myUl1 li{
+                            list-style: none;
+                        }
+                        #myUl1 a{
+                            color:#000000;!important;
+                            font-weight: 700;
+                        }
+                        .btn-pink-moon{
+                            background: #ec008c;  /* fallback for old browsers */
+                            background: -webkit-linear-gradient(to right, #fc6767, #ec008c);  /* Chrome 10-25, Safari 5.1-6 */
+                            background: linear-gradient(to right, #fc6767, #ec008c); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+                            color: #000000;
+                            border: 3px solid #eee;
+                        }
+                        .btn-rounded{
+                            border-radius: 35px;
+                        }
+                </style>
+                <div>
+                    <div class="container">
+                        <div id="celogo" class="topnav">
+                            <img src="https://snscourseware.org/images/sns-arts-logo.png" alt="Smiley face" height="90" width="330">
+                            <span id="cecode" style="text-align: left; padding-left:50px;">PG Counselling Code: 326</span>
+        
+                            <div class="topnav-right">
+                              <img src="https://snscourseware.org/images/naac-logo.png" alt="Smiley face" height="110" width="140">
+                              <img src="https://snscourseware.org/images/aicte-logo.png" alt="Smiley face" height="80" width="90">
+                            </div>
+                        </div>
+                    </div>
+                    <center>
+                        <p class="blink">
+                            <a rel="nofollow" href="https://snscourseware.org/snsrcas/results.php">
+                                November / December 2024 - All UG &amp; PG Results
+                            </a>
+                        </p>
+                    </center>
+        
+        
+                    <div class="topnav" id="myTopnav">                    
+                        <div class="container">
+                            <a href="https://drsnsrcas.ac.in/committeessnsct2/" target="_blank">COMMITTEES</a>
+                            <a href="https://drsnsrcas.ac.in/club/" target="_blank">CLUBS</a>
+                            <a target="_blank" href="https://mail.google.com/a/drsnsrcas.ac.in">CAMPUS GMAIL</a>        
+                            <a href="https://drsnsrcas.ac.in/academic_calendarfin/">ACADEMIC CALENDAR</a>
+                            <!--a href="https://tinyurl.com/SNS-admsn">ONLINE ADMISSION</a-->
+                            <a href="https://drsnsrcas.ac.in/Enquiry/">ENQUIRE NOW</a>
+                            <a href="https://sns.bitrix24.in/~iMUxL" target="_blank">AICTE</a>
+                            <a href="https://drsnsrcas.ac.in/Governance/">Governance</a>
+                            <a href="https://drsnsrcas.ac.in/Research/">Research</a>
+                            <a href="https://drsnsrcas.ac.in/ariiasnsrcas/">ARIIA</a>
+                            <!--a href="https://drsnsrcas.ac.in/aqardrsnsrcas/">AQAR</a-->
+                            <a href="https://drsnsrcas.ac.in/transportationdrsnsrcas/">TRANSPORT</a>
+                            <a href="https://drsnsrcas.ac.in/hosteldrsnsrcas/">HOSTEL</a>
+                            <a href="https://drsnsrcas.ac.in/forms-to-download/">FORMS</a>
+                            <a href="https://drsnsrcas.ac.in/centrallibrarydrsnsrcas/">CENTRAL LIBRARY</a>
+                            <a href="https://drsnsrcas.ac.in/PerspectivePlan/">PERSPECTIVE PLAN</a>
+                            <a href="https://drsnsrcas.ac.in/naac/">GUIDELINES</a>
+                            <a href="https://drsnsrcas.ac.in/naac/">NAAC</a>
+                            <a href="https://snsdoc.drsnsrcas.ac.in/naac/QnM/Regulation%20Website.pdf" data-lf-fd-inspected-jmvz8g0gglp72pod="true">REGULATIONS</a>
+                            <a href="https://drsnsrcas.ac.in/iqacdrsnsrcas/">IQAC</a>
+                            <a href="https://drsnsrcas.ac.in/Activities/" target="_blank">ACTIVITES</a>
+                            <a href="https://drsnsrcas.ac.in/SportsActivities/" target="_blank">SPORTS ACTIVITIES</a>
+                            <a href="https://snsdoc.drsnsrcas.ac.in/.pdf" target="_blank" data-lf-fd-inspected-jmvz8g0gglp72pod="true">RTI</a>
+                            <a href="https://drsnsrcas.ac.in/coedrsnsrcas/">COE</a>
+                            <!--a href="https://drive.google.com/file/d/1hd3Rn77r6koqQzV_Gh_CLbtJMjUmYrRb/view?usp=share_link">NIRF</a-->
+                            <a href="https://drsnsrcas.ac.in/nirfdrsnsrcas/" target="_blank">NIRF</a>
+                            <a href="https://drsnsrcas.ac.in/sportsdrsnsrcas/" target="_blank">SPORTS</a>
+                            <a href="https://drsnsrcas.ac.in/Academic_Council/">ACADEMIC COUNCIL MEMBERS</a>
+                            <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+                            <i class="fa fa-bars"></i>
+                            </a>
+                        </div>
+                    </div>       
+        
+                    <script data-skip-moving="true">
+                        function myFunction(){
+                            var x = document.getElementById("myTopnav");
+                            if (x.className === "topnav"){
+                                x.className += " responsive";
+                            }else{
+                                x.className = "topnav";
+                            }
+                        }
+                    </script>
+                </div>
+            </section>
+        </div>
+        <div id="b153962" class="block-wrapper block-html">
+            <section class="landing-block g-pl-0 g-pr-0 g-pb-auto g-pt-auto g-mt-auto" style="--bg: ;--bg-url: ;--bg-url-2x: ;--bg-overlay: ;--bg-size: ;--bg-attachment: ;background-image: ;">
+                <div class=" con" style="padding: 0px 0px 0px 0px;">
+                    <marquee id="myUl1" class="text-nowrap1" onmouseover="this.stop();" onmouseout="this.start();">        
+                        <strong>News &amp; Events:</strong>
+                        •  M/S. Renault Nissan- Interview on 2nd Sep 2024 -  03 students got Placed.
+                                    
+                        • M/S. Tata consultancy services (2.64LPA)- Interview on 9th Nov 2024 -  90 students got Placed.
+                                    
+                         1. M/s. Ecom Express Limited conducted campus drives on 28-8-2024 &amp; 29-8-2024. 23 students placed as Internships.
+                                    
+                        2. M/s CISCO Systems (India) Private Ltd conducted virtual drive on 3rd August 2024 - 1 Student placed as India Technical Apprentice
+                                    
+                        3. M/s. Flipkart conducted a campus drive on 11-9-2024 . 39 students placed as Internships.
+                                    
+                        4. M/s . LTIMindtree - Campus Drive on 14-9-2024 Salary : 3.19 LPA
+                    </marquee>
+                </div>
+            </section>
+        </div>
+        <div id="block47348" class="block-wrapper block-0-menu-17-restaurant">
+            <header class="g-bg-green g-z-index-9999 landing-block landing-block-menu u-header u-header--relative u-header--static" style="--bg: ;">
+                <div class="u-header__section u-header__section--light g-transition-0_3 g-py-16" data-header-fix-moment-exclude="g-py-16" data-header-fix-moment-classes="u-shadow-v27 g-py-6">
+                    <nav class="navbar navbar-expand-lg g-py-0 g-mt-3 g-px-10 u-navbar-color-black u-navbar-color-white--hover u-navbar-align-right" style="--navbar-color: ;--navbar-color--hover: ;">
+                        <div class="container">
+                            <a href="https://drsnsrcas.ac.in/" class="landing-block-node-menu-logo-link navbar-brand u-header__logo p-0" target="_self">
+                                <img class="landing-block-node-menu-logo u-header__logo-img u-header__logo-img--main g-max-width-180" src="https://cdn.bitrix24.com/b11752903/landing/017/0175e5caae3b08276ebe14d717efa1e0/1_1x.png" alt="" data-fileid="32496" data-fileid2x="32498" data-pseudo-url="{&quot;text&quot;:&quot;&quot;,&quot;href&quot;:&quot;#&quot;,&quot;target&quot;:&quot;_blank&quot;,&quot;enabled&quot;:false}" data-lazy-img="Y" loading="lazy" srcset="https://cdn.bitrix24.com/b11752903/landing/162/162f0a273cb4f4934085387daf2e80d4/1_2x.png 2x">
+                            </a>                        
+                            <div class="navbar-collapse align-items-center flex-sm-row collapse" id="navBar44096" style="">
+                                <ul class="landing-block-node-menu-list js-scroll-nav navbar-nav text-uppercase g-font-weight-700 g-font-size-12 g-pt-20 g-pt-0--lg ml-auto">
+                                    <li class="landing-block-node-menu-list-item nav-item g-mx-10--lg g-mb-7 g-mb-0--lg">
+                                        <a href="https://drsnsrcas.ac.in/home/" class="landing-block-node-menu-list-item-link nav-link p-0 g-text-transform-none g-letter-spacing-inherit g-font-open-sans g-font-weight-700 g-font-size-13" target="_self">HOME</a>
+                                    </li>
+                                    <li class="landing-block-node-menu-list-item nav-item g-mx-10--lg g-mb-7 g-mb-0--lg">
+                                        <a href="https://drsnsrcas.ac.in/#block44136" class="landing-block-node-menu-list-item-link nav-link p-0 g-font-weight-700 g-font-open-sans g-font-size-12" target="_self">About Us</a>
+                                    </li>
+                                    <li class="landing-block-node-menu-list-item nav-item g-mx-10--lg g-mb-7 g-mb-0--lg">
+                                        <a href="https://drsnsrcas.ac.in/#block44140" class="landing-block-node-menu-list-item-link nav-link p-0 g-font-weight-700 g-font-open-sans g-font-size-12" target="_self">Spotlights</a>
+                                    </li>
+                                    <li class="landing-block-node-menu-list-item nav-item g-mx-10--lg g-mb-7 g-mb-0--lg">
+                                        <a href="https://drsnsrcas.ac.in/#b73946" class="landing-block-node-menu-list-item-link nav-link p-0 g-font-open-sans g-font-weight-700 g-font-size-12" target="_self">NewsRoom</a>
+                                    </li>
+                                    <li class="landing-block-node-menu-list-item nav-item g-mx-10--lg g-mb-7 g-mb-0--lg">
+                                        <a href="https://drsnsrcas.ac.in/#block44184" class="landing-block-node-menu-list-item-link nav-link p-0 g-font-weight-700 g-font-open-sans g-font-size-12" target="_self">Differentiators</a>
+                                    </li>
+                                    <li class="landing-block-node-menu-list-item nav-item g-mx-10--lg g-mb-7 g-mb-0--lg">
+                                        <a href="https://drsnsrcas.ac.in/#programmes" class="landing-block-node-menu-list-item-link nav-link p-0 g-font-weight-700 g-font-open-sans g-font-size-12" target="_self">PROGRAMMES</a>
+                                    </li>
+                                    <li class="landing-block-node-menu-list-item nav-item g-mx-10--lg g-mb-7 g-mb-0--lg">
+                                        <a href="https://snsdoc.drsnsrcas.ac.in/naac/QnM/Criterion%201/C1%20Value%20added%20Website.pdf" class="landing-block-node-menu-list-item-link nav-link p-0 g-letter-spacing-inherit text-uppercase g-font-open-sans g-font-weight-700 g-font-size-12" target="_blank" data-lf-fd-inspected-jmvz8g0gglp72pod="true">ADD ON / VALUE ADDED</a>
+                                    </li><li class="landing-block-node-menu-list-item nav-item g-mx-10--lg g-mb-7 g-mb-0--lg">
+                                        <a href="https://drsnsrcas.ac.in/#block44200" class="landing-block-node-menu-list-item-link nav-link p-0 g-font-mukta text-uppercase g-font-weight-700 g-font-size-12" target="_self">Placement</a>
+                                    </li>
+                                    <li class="landing-block-node-menu-list-item nav-item g-mx-10--lg g-mb-7 g-mb-0--lg">
+                                        <a href="https://drsnsrcas.ac.in/admissionsdrsnsrcas/#block60720" class="landing-block-node-menu-list-item-link nav-link p-0 g-font-mukta g-font-weight-700 g-font-size-12" target="_self">ADMISSIONS</a>
+                                    </li>
+                                    <li class="landing-block-node-menu-list-item nav-item g-mx-10--lg g-mb-7 g-mb-0--lg">
+                                        <a href="https://drsnsrcas.ac.in/#block44210" class="landing-block-node-menu-list-item-link nav-link p-0 g-font-mukta g-font-size-12 g-font-weight-800" target="_self">Life @SNS</a>
+                                    </li>
+                                    <li class="landing-block-node-menu-list-item nav-item g-mx-10--lg g-mb-7 g-mb-0--lg">
+                                        <a href="https://drsnsrcas.ac.in/universitycollaborat/" class="landing-block-node-menu-list-item-link nav-link p-0 g-text-transform-none g-letter-spacing-inherit g-font-open-sans g-font-weight-700 g-font-size-13" target="_self">UNIVERSITY COLLABORATIONS</a>
+                                    </li>
+                                    <li class="landing-block-node-menu-list-item nav-item g-mx-10--lg g-mb-7 g-mb-0--lg">
+                                        <a href="https://drsnsrcas.ac.in/#block44216" class="landing-block-node-menu-list-item-link nav-link p-0 g-font-mukta g-font-weight-700 g-font-size-12" target="_self">Contact</a>
+                                    </li>
+                                    <li class="landing-block-node-menu-list-item nav-item g-mx-10--lg g-mb-7 g-mb-0--lg">
+                                        <a href="https://drsnsrcas.ac.in/BestPractices/" class="landing-block-node-menu-list-item-link nav-link p-0 g-text-transform-none g-letter-spacing-inherit g-font-open-sans g-font-weight-700 g-font-size-13" target="_self">BEST PRACTICES</a>
+                                    </li>
+                                    <li class="landing-block-node-menu-list-item nav-item g-mx-10--lg g-mb-7 g-mb-0--lg">
+                                        <a href="https://drsnsrcas.ac.in/insdistinctiveness" class="landing-block-node-menu-list-item-link nav-link p-0 g-text-transform-none g-letter-spacing-inherit g-font-open-sans g-font-weight-700 g-font-size-13" target="_self">DISTINCTIVENESS</a>
+                                    </li>
+                                    {% if request.user.is_authenticated %}                                        
+                                        <li class="landing-block-node-menu-list-item nav-item g-mx-10--lg g-mb-7 g-mb-0--lg">
+                                            <a href="{% url 'logout' %}" class="landing-block-node-menu-list-item-link nav-link p-0 g-text-transform-none g-letter-spacing-inherit g-font-open-sans g-font-weight-700 g-font-size-13" target="_self">
+                                                Logout
+                                            </a>
+                                        </li>
+                                    {% else %}
+                                        <li class="landing-block-node-menu-list-item nav-item g-mx-10--lg g-mb-7 g-mb-0--lg">
+                                            <a href="{% url 'login' %}" class="landing-block-node-menu-list-item-link nav-link p-0 g-text-transform-none g-letter-spacing-inherit g-font-open-sans g-font-weight-700 g-font-size-13" target="_self">
+                                                Login
+                                            </a>
+                                        </li>
+                                    {% endif %}
+                                </ul>
+                            </div>
+                            <button class="navbar-toggler btn g-line-height-1 g-brd-none g-pa-0 ml-auto collapsed" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navBar44096" data-toggle="collapse" data-target="#navBar44096">
+                            <span class="hamburger hamburger--slider">
+                              <span class="hamburger-box">
+                                <span class="hamburger-inner">                                    
+                                </span>
+                              </span>
+                            </span>
+                            </button>
+                        </div>
+                    </nav>
+                </div>
+            </header>
+        </div>
+    </div>
+    <main class="pt-5">
+        {% if messages %}
+            {% for message in messages %}
+                <div class="alert {{ message.tags }} alert-dismissible fade show" role="alert">
+                    {{ message }}
+                    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                </div>
+            {% endfor %}
+        {% endif %}
+        
+        {% block content %} {% endblock %}
+    </main>
+<div class="landing-footer">
+    <div id="block44112" class="block-wrapper block-35-2-footer-dark">
+        <section class="g-pb-auto g-bg-gray-dark-v3 g-pt-9">
+	        <div class="container">
+	        	<div class="row">
+	        		<div class="landing-block-node-main-card js-animation fadeInLeft col-sm-12 col-md-6 col-lg-6 g-mb-25 g-mb-0--lg" style="animation-duration: 1000ms; animation-play-state: running; animation-name: none;">
+	        			<h2 class="landing-block-node-title text-uppercase g-font-weight-700 g-font-size-16 g-mb-20 g-color" style="--color: #72c02c;">Contact us</h2>
+	        			<div class="landing-block-node-text g-font-size-default g-mb-20 g-color-white"><p> Dr. SNS Rajalakshmi College of Arts and Science (Autonomous)</p></div>
+                    
+	        			<address class="g-mb-20"><div class="landing-block-card-contact g-pos-rel g-pl-20 g-mb-7 landing-card" data-card-preset="text">
+	        					<div class="landing-block-node-card-contact-icon-container g-color-gray-light-v1 g-absolute-centered--y g-left-0">
+	        						<i class="landing-block-node-card-contact-icon icon-communication-151 u-line-icon-pro" data-pseudo-url="{&quot;text&quot;:&quot;&quot;,&quot;href&quot;:&quot;#&quot;,&quot;target&quot;:&quot;_blank&quot;,&quot;enabled&quot;:false}"></i>
+	        					</div>
+	        					<div class="landing-block-node-card-contact-text g-color-gray-light-v1"><div>Address: 486,Thudiyalur-<span style="font-size: 1.14286rem;">Saravanampatti Road,</span></div><div>Chinnavedampatti (Post), <br></div><div>Coimbatore - 641049. </div></div>
+	        				</div><div class="landing-block-card-contact g-pos-rel g-pl-20 g-mb-7" data-card-preset="link">
+	        					<div class="landing-block-node-card-contact-icon-container g-color-gray-light-v1 g-absolute-centered--y g-left-0">
+	        						<i class="landing-block-node-card-contact-icon icon-communication-008 u-line-icon-pro" data-pseudo-url="{&quot;text&quot;:&quot;&quot;,&quot;href&quot;:&quot;#&quot;,&quot;target&quot;:&quot;_blank&quot;,&quot;enabled&quot;:false}"></i>
+	        					</div>
+	        					<div>
+	        						<span class="landing-block-node-card-contact-text g-color-gray-light-v1">Mobile Number:</span>
+	        						<a class="landing-block-node-card-contact-link g-color-gray-light-v1 g-font-weight-700" href="tel:75300937257530093726" target="_blank">75300 93725, 75300 93726</a>
+	        					</div>
+	        				</div><div class="landing-block-card-contact g-pos-rel g-pl-20 g-mb-7" data-card-preset="link">
+	        					<div class="landing-block-node-card-contact-icon-container g-color-gray-light-v1 g-absolute-centered--y g-left-0">
+	        						<i class="landing-block-node-card-contact-icon icon-communication-154 u-line-icon-pro" data-pseudo-url="{&quot;text&quot;:&quot;&quot;,&quot;href&quot;:&quot;#&quot;,&quot;target&quot;:&quot;_blank&quot;,&quot;enabled&quot;:false}"></i>
+	        					</div>
+	        					<div>
+	        						<span class="landing-block-node-card-contact-text g-color-gray-light-v1">Email:</span>
+	        						<a class="landing-block-node-card-contact-link g-color-gray-light-v1 g-font-weight-700" href="mailto:office@drsnsrcas.ac.in" target="_blank">office@drsnsrcas.ac.in</a>
+	        					</div>
+	        				</div><div class="landing-block-card-contact g-pos-rel g-pl-20 g-mb-7" data-card-preset="link">
+	        					<div class="landing-block-node-card-contact-icon-container g-color-gray-light-v1 g-absolute-centered--y g-left-0">
+	        						<i class="landing-block-node-card-contact-icon icon-communication-141 u-line-icon-pro" data-pseudo-url="{&quot;text&quot;:&quot;&quot;,&quot;href&quot;:&quot;#&quot;,&quot;target&quot;:&quot;_blank&quot;,&quot;enabled&quot;:false}"></i>
+	        					</div>
+	        					<div>
+	        						<span class="landing-block-node-card-contact-text g-color-gray-light-v1">Career Opportunity:</span>
+	        						<a class="landing-block-node-card-contact-link g-color-gray-light-v1 g-font-weight-700" href="mailto:job@snsgroups.com" target="_blank">job@snsgroups.com</a>
+	        					</div>
+	        				</div></address>
+                        
+	        		</div>
+                
+	        		<div class="landing-block-node-column js-animation fadeInRight col-sm-12 col-md-2 col-lg-2 g-mb-25 g-mb-0--lg" style="animation-duration: 1000ms; animation-play-state: running; animation-name: none;">
+	        			<h2 class="landing-block-node-title text-uppercase g-font-weight-700 g-font-size-16 g-mb-20 g-color" style="--color: #72c02c;">Important Links</h2>
+	        			<ul class="landing-block-card-list1 list-unstyled g-mb-30"><li class="landing-block-card-list1-item g-mb-10">
+	        					<a class="landing-block-node-list-item text-left g-font-size-12 g-color-white" href="https://drsnsrcas.ac.in/nirfdrsnsrcas/" target="_blank">NIRF</a>
+	        				</li><li class="landing-block-card-list1-item g-mb-10">
+	        					<a class="landing-block-node-list-item text-left g-font-size-12 g-color-white" href="https://drsnsrcas.ac.in/aqardrsnsrcas/" target="_blank">AQAR</a>
+	        				</li><li class="landing-block-card-list1-item g-mb-10">
+	        					<a class="landing-block-node-list-item text-left g-font-size-12 g-color-white" href="https://sns.bitrix24.com/~e5Dxy" target="_blank">AICTE</a>
+	        				</li><li class="landing-block-card-list1-item g-mb-10">
+	        					<a class="landing-block-node-list-item text-left g-font-size-12 g-color-white" href="https://drsnsrcas.ac.in/preview/5bbf99201b30e8ad5f6fd70f1ad6d4bf/innovation-startup-policy/?ts=1664437564" target="_blank">NISP</a>
+	        				</li><li class="landing-block-card-list1-item g-mb-10">
+	        					<a class="landing-block-node-list-item text-left g-font-size-12 g-color-white" href="https://drsnsrcas.ac.in/iqacdrsnsrcas/" target="_blank">INTERNAL QUALITY ASSURANCE CELL</a>
+	        				</li><li class="landing-block-card-list1-item g-mb-10">
+	        					<a class="landing-block-node-list-item text-left g-font-size-12 g-color-white" href="https://drsnsrcas.ac.in/innovation-startup-policy/" target="_self">INNOVATION COUNCIL &amp; STARTUP POLICY</a>
+	        				</li><li class="landing-block-card-list1-item g-mb-10">
+	        					<a class="landing-block-node-list-item text-left g-font-size-12 g-color-white" href="https://drsnsrcas.ac.in/centrallibrarydrsnsrcas/" target="_blank">CENTRAL LIBRARY</a>
+	        				</li><li class="landing-block-card-list1-item g-mb-10">
+	        					<a class="landing-block-node-list-item text-left g-font-size-12 g-color-white" href="https://drsnsrcas.ac.in/hosteldrsnsrcas/" target="_blank">HOSTEL FACILITIES</a>
+	        				</li><li class="landing-block-card-list1-item g-mb-10">
+	        					<a class="landing-block-node-list-item text-left g-font-size-12 g-color-white" href="https://drsnsrcas.ac.in/transportationdrsnsrcas/" target="_blank">TRANSPORTATION</a>
+	        				</li><li class="landing-block-card-list1-item g-mb-10">
+	        					<a class="landing-block-node-list-item text-left g-font-size-12 g-color-white" href="https://drsnsrcas.ac.in/mandatorydisclosure/" target="_self">MANDATORY DISCLOSURE</a>
+	        				</li></ul>
+	        		</div>
+                
+	        		<div class="landing-block-node-column js-animation bounceInRight col-sm-12 col-md-2 col-lg-2 g-mb-25 g-mb-0--lg" style="animation-duration: 1000ms; animation-play-state: running; animation-name: none;">
+	        			<h2 class="landing-block-node-title text-uppercase g-font-weight-700 g-font-size-16 g-mb-20 g-color" style="--color: #72c02c;">Our institutions</h2>
+	        			<ul class="landing-block-card-list2 list-unstyled g-mb-30"><li class="landing-block-card-list2-item g-mb-10">
+	        					<a class="landing-block-node-list-item text-left g-font-size-12 g-color-white" href="https://www.snsgroups.com/" target="_blank">SNS GROUP OF INSTITUTIONS</a>
+	        				</li><li class="landing-block-card-list2-item g-mb-10">
+	        					<a class="landing-block-node-list-item text-left g-font-size-12 g-color-white" href="https://www.snsacademy.org/" target="_blank">SNS ACADEMY</a>
+	        				</li><li class="landing-block-card-list2-item g-mb-10">
+	        					<a class="landing-block-node-list-item text-left g-font-size-12 g-color-white" href="http://www.snsct.org/" target="_blank">SNS COLLEGE OF TECHNOLOGY</a>
+	        				</li><li class="landing-block-card-list2-item g-mb-10">
+	        					<a class="landing-block-node-list-item text-left g-font-size-12 g-color-white" href="https://snsce.ac.in/" target="_blank">SNS COLLEGE OF ENGINEERING</a>
+	        				</li><li class="landing-block-card-list2-item g-mb-10">
+	        					<a class="landing-block-node-list-item text-left g-font-size-12 g-color-white" href="http://www.snscphs.org/" target="_blank">SNS COLLEGE OF PHARMACY AND HEALTH SCIENCE</a>
+	        				</li><li class="landing-block-card-list2-item g-mb-10">
+	        					<a class="landing-block-node-list-item text-left g-font-size-12 g-color-white" href="http://www.snscahs.org/" target="_blank">SNS COLLEGE OF ALLIED HEALTH SCIENCE</a>
+	        				</li><li class="landing-block-card-list2-item g-mb-10">
+	        					<a class="landing-block-node-list-item text-left g-font-size-12 g-color-white" href="http://drsnsce.edu.in/" target="_blank">DR. SNS COLLEGE OF EDUCATION</a>
+	        				</li><li class="landing-block-card-list2-item g-mb-10">
+	        					<a class="landing-block-node-list-item text-left g-font-size-12 g-color-white" href="https://snscphysio.org/" target="_blank">SNS COLLEGE OF PHYSIOTHERAPY</a>
+	        				</li><li class="landing-block-card-list2-item g-mb-10">
+	        					<a class="landing-block-node-list-item text-left g-font-size-12 g-color-white" href="https://snscnursing.org/" target="_blank">SNS COLLEGE OF NURSING</a>
+	        				</li><li class="landing-block-card-list2-item g-mb-10">
+	        					<a class="landing-block-node-list-item text-left g-font-size-12 g-color-white" href="https://snsbschool.in/" target="_blank">SNS B-SPINE - AN EXPERIENTIAL B SCHOOL</a>
+	        				</li></ul>
+	        		</div>
+                
+	        		<div class="landing-block-node-column js-animation bounceInRight col-sm-12 col-md-2 col-lg-2" style="animation-duration: 1000ms; animation-play-state: running; animation-name: none;">
+	        			<h2 class="landing-block-node-title text-uppercase g-font-weight-700 g-font-size-16 g-mb-20 g-color" style="--color: #72c02c;">QUICK LINKS</h2>
+	        			<ul class="landing-block-card-list1 list-unstyled g-mb-30"><li class="landing-block-card-list3-item g-mb-10">
+	        					<a class="landing-block-node-list-item text-left g-font-size-12 g-color-white" href="https://drsnsrcas.ac.in/helpdesk/" target="_blank">HELP DESK</a>
+	        				</li><li class="landing-block-card-list3-item g-mb-10">
+	        					<a class="landing-block-node-list-item text-left g-font-size-12 g-color-white" href="https://snsdoc.drsnsrcas.ac.in/naac/QnM/Criterion%201/C1%20Feedback%20Website.pdf" target="_blank" data-lf-fd-inspected-jmvz8g0gglp72pod="true">FEEDBACK</a>
+	        				</li><li class="landing-block-card-list3-item g-mb-10">
+	        					<a class="landing-block-node-list-item text-left g-font-size-12 g-color-white" href="https://drsnsrcas.directverify.in" target="_blank">CERTIFICATE VERIFICATION</a>
+	        				</li><li class="landing-block-card-list3-item g-mb-10">
+	        					<a class="landing-block-node-list-item text-left g-font-size-12 g-color-white" href="https://drsnsrcas.ac.in/placementdrsnsrcas/" target="_self">PLACEMENT</a>
+	        				</li><li class="landing-block-card-list3-item g-mb-10">
+	        					<a class="landing-block-node-list-item text-left g-font-size-12 g-color-white" href="https://snscourseware.org/snsrcas/" target="_blank">SNS COURSEWARE</a>
+	        				</li><li class="landing-block-card-list3-item g-mb-10">
+	        					<a class="landing-block-node-list-item text-left g-font-size-12 g-color-white" href="https://drsnsrcas.ac.in/admissionsdrsnsrcas/" target="_blank">ADMISSIONS</a>
+	        				</li><li class="landing-block-card-list3-item g-mb-10">
+	        					<a class="landing-block-node-list-item text-left g-font-size-12 g-color-white" href="https://drsnsrcas.ac.in/scholarshipsadmisisonsdrsnsrcas/" target="_blank">SCHOLARSHIPS</a>
+	        				</li><li class="landing-block-card-list3-item g-mb-10">
+	        					<a class="landing-block-node-list-item text-left g-font-size-12 g-color-white" href="http://www.snsalumni.in/" target="_blank">ALUMNI ASSOCIATION</a>
+	        				</li><li class="landing-block-card-list3-item g-mb-10">
+	        					<a class="landing-block-node-list-item text-left g-font-size-12 g-color-white" href="https://drsnsrcas.ac.in/studentswelfarecell/" target="_blank">STUDENT CELLS</a>
+	        				</li><li class="landing-block-card-list3-item g-mb-10">
+	        					<a class="landing-block-node-list-item text-left g-font-size-12 g-color-white" href="https://sns.bitrix24.com/~HiRzM" target="_blank">UNDERTAKING</a>
+	        				</li><li class="landing-block-card-list3-item g-mb-10">
+	        					<a class="landing-block-node-list-item text-left g-font-size-12 g-color-white" href="https://mail.google.com/a/drsnsrcas.ac.in" target="_self">CAMPUS GMAIL</a>
+	        				</li><li class="landing-block-card-list3-item g-mb-10">
+	        					<a class="landing-block-node-list-item text-left g-font-size-12 g-color-white" href="https://sns.bitrix24.com/~d50WF" target="_blank">AGNIPATH</a>
+	        				</li><li class="landing-block-card-list3-item g-mb-10">
+	        					<a class="landing-block-node-list-item text-left g-font-size-12 g-color-white" href="https://drsnsrcas.ac.in/CodeofConduct/" target="_blank">CODE OF CONDUCT</a>
+	        				</li><li class="landing-block-card-list3-item g-mb-10">
+	        					<a class="landing-block-node-list-item text-left g-font-size-12 g-color-white" href="https://drsnsrcas.ac.in/Facilities/" target="_blank">CONSERVATION FACILITIES</a>
+	        				</li><li class="landing-block-card-list3-item g-mb-10">
+	        					<a class="landing-block-node-list-item text-left g-font-size-12 g-color-white" href="https://drsnsrcas.ac.in/Sourcesofenergy/" target="_blank">SOURCES OF ENERGY</a>
+	        				</li><li class="landing-block-card-list3-item g-mb-10">
+	        					<a class="landing-block-node-list-item text-left g-font-size-12 g-color-white" href="https://drsnsrcas.ac.in/QualityAudit/" target="_blank">QUALITY AUDIT</a>
+	        				</li></ul>
+	        		</div>
+                
+	        	</div>
+	        </div>
+        </section>
+    </div>
+</div>
+</body>
+</html>

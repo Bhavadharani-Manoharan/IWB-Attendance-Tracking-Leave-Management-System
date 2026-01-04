@@ -1,0 +1,60 @@
+{% extends 'header.html' %}
+
+{% block title %}View Form Status{% endblock %}
+
+{% block content %}
+    <div class="container mt-4">
+        <h1>View Your Form Status</h1>
+        
+        <table class="table table-bordered">
+            <thead>
+                <tr>
+                    <th>Form Type</th>
+                    <th>Submited date</th>
+                    <th>Status/Action</th>
+                    <th>Student Details</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% if forms %}
+                    {% for form in forms %}
+                        <tr>
+                        {% if student%}
+                            <td>
+                                <a href="{% url 'view_form' form.id form.form_type %}" >{{ form.form_type }}</a>                                
+                            </td>
+                            <td>{{ form.submited_date }}</td>
+                            <td>
+                                <span class="text-muted">{{ form.approval_status }}</span>                            
+                            </td>
+                            <td>
+                                No Data
+                            </td>
+                        {% elif staff %}
+                            <td>
+                                <a href="{% url 'view_form' form.id form.form_type %}" >{{ form.form_type }}: {{ form.student }}</a>
+                            </td>
+                            <td>{{ form.submited_date }}</td>
+                            <td>
+                                {% if form.approval_status == 'Pending' or form.approval_status == 'Approved by Staff' and user.staff.position == 'HOD' or form.approval_status == 'Approved by HOD' and user.staff.position == 'Principal' %}
+                                    <a href="{% url 'approve_and_reject_form' form.id form.form_type form.approval_status 'Approve' %}" class="btn btn-success btn-sm">Approve</a>
+                                    <a href="{% url 'approve_and_reject_form' form.id form.form_type form.approval_status 'Reject' %}" class="btn btn-danger btn-sm">Reject</a>
+                                {% else %}
+                                    <span class="text-muted">{{ form.approval_status }}</span>
+                                {% endif %}
+                            </td>
+                            <td> 
+                                <a href="{% url 'student_details' form.student.reg_id %}" >Click here </a>
+                            </td>
+                        {% endif %}
+                        </tr>
+                    {% endfor %}
+                {% else %}
+                    <td></td>
+                    <td>No Data</td>
+                    <td></td> 
+                {% endif %}
+            </tbody>
+        </table>
+    </div>
+{% endblock %}

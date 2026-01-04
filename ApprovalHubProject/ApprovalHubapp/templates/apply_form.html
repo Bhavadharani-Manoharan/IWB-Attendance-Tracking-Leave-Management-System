@@ -1,0 +1,74 @@
+{% extends 'header.html' %}
+
+{% block title %}Apply for {{ form_type }}{% endblock %}
+
+{% block content %}
+    <div class="container mt-4">
+        <h1 class="text-center">Application for {{ form_type }}</h1>
+
+        <form method="POST">
+            {% csrf_token %}
+            
+            <div class="letter-format border p-4 mt-4">
+                <p class="text-center"><img src="https://snscourseware.org/images/sns-arts-logo.png" alt="Smiley face" height="90" width="330"></p>
+                <p class="text-end">{{ user.name }}<br>{{ user.email }}<br>{{ user.mobile_number }}<br>{{ user.department }}</p>
+                <p class="text-start">Date: {{ today_date }}</p>
+                
+                <p>To,<br>
+                    &nbsp The Principal,<br>
+                    &nbsp Dr. SNS Rajalakshmi College of Arts and Science,<br>
+                    &nbsp Coimbatore - 49</p>
+
+                <!-- Static Subject with Small Input Field -->
+                <p>
+                    <strong>Subject:</strong> Requesting for 
+                    {% if form.form_type == "OD Form" %}
+                        On Duty
+                    {% elif form.form_type == "Leave Form" %}
+                        Leave
+                    {% elif form.form_type == "Permission Form" %}
+                        Permission
+                    {% else %}
+                        {{ form_type }}
+                    {% endif %}
+                    
+                    <!-- Small Input Field for User Input -->
+                    <input type="text" name="subject_detail" class="form-control d-inline-block w-50 ms-2" placeholder="Enter brief reason" required>
+                </p>
+
+                <p>Respected Sir/Madam,</p>
+
+                <p>
+                    I am writing to formally request a <strong>{{ form_type.lower }}</strong> due to the following reason:
+                </p>
+
+                <!-- User Inputs Detailed Reason -->
+                <div class="form-group">
+                    <label for="reason">Reason:</label>
+                    <textarea id="reason" name="reason" class="form-control" rows="4" required></textarea>
+                </div>
+
+                <!-- Start Date and End Date Fields -->
+                <div class="form-group mt-3 w-25">
+                    <label for="start_date">Start Date:</label>
+                    <input type="date" id="start_date" name="start_date" class="form-control" required>
+                </div>
+                <div class="form-group mt-3 w-25">
+                    <label for="end_date">End Date:</label>
+                    <input type="date" id="end_date" name="end_date" class="form-control" required>
+                </div>
+
+                <p>I assure you that I will make up for any missed responsibilities and adhere to the required procedures.</p>
+                
+                <p>Thank you for your time and consideration.</p>
+                
+                <p>Sincerely,</p>
+                <p>{{ user.name }}</p>
+            </div>
+
+            <div class="text-center mt-3 mb-5">
+                <button type="submit" class="btn btn-primary">Submit Application</button>
+            </div>
+        </form>
+    </div>
+{% endblock %}

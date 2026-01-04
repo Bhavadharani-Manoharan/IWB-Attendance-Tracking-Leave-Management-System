@@ -1,0 +1,50 @@
+{% extends 'header.html' %}
+{% load static %}
+{% block title %}Home Page{% endblock %}
+
+{% block content %}
+    {% if user.is_authenticated %}
+    <div class="card shadow-lg p-4 " style="width: 100%; margin-bottom:10%">
+        <div class='row'>
+            <div class='col-lg-4 d-flex justify-content-center'>
+                <img src="{% static 'image/th.jpg' %}" />
+            </div>
+            <div class="col-lg-8 card-body align-content-center">
+                <h4 class="card-title mb-3">Welcome, {{ user.name }}!</h4>                    
+                {% if user.is_staff %}
+                <p class="mb-1">
+                    <strong class="me-2">Department:</strong>
+                    <span>{{ user.staff.department }}</span>
+                </p>
+                <p class="mb-1">
+                    <strong class="me-2">Position:</strong>
+                    <span>{{ user.staff.position }}</span>
+                </p>
+                <p class="mb-3">
+                    <strong class="me-2">Staff ID:</strong>
+                    <span>{{ user.staff.staff_id }}</span>
+                </p>
+                {% else %}
+                    <p class="mb-3"><strong>Department:</strong> {{ user.student.department }}</p>
+                    <p class="mb-3"><strong>Student ID:</strong> {{ user.student.reg_id }}</p>
+                    <p class="mb-3"><strong>Attendance:</strong> {{ user.student.attendance }}</p>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+        <div class="container mt-5 d-flex justify-content-center " style="margin-bottom:10%">                
+            <div class="text-center">
+                {% if user.is_staff %}
+                    <a href="{% url 'view_form_status' %}" class="btn btn-info mb-3">View Submitted Forms</a>
+                {% else %}
+                    <div class="menu-options">
+                        <a href="{% url 'apply_form' form_type='OD' %}" class="btn btn-primary mb-3">Apply for OD</a>
+                        <a href="{% url 'apply_form' form_type='Leave' %}" class="btn btn-primary mb-3">Apply for Leave</a>
+                        <a href="{% url 'apply_form' form_type='Permission' %}" class="btn btn-primary mb-3">Apply for Permission</a>
+                        <a href="{% url 'view_form_status' %}" class="btn btn-info mb-3">View Submitted Forms</a>
+                    </div>
+                {% endif %}
+            </div>                
+        </div>
+    {% endif %}
+{% endblock %}

@@ -1,0 +1,116 @@
+{% extends 'header.html' %}
+
+{% block title %}Preview Application{% endblock %}
+
+{% block content %}
+    <style>
+        /* Style for print preview */
+        @media print {
+            /* Hide elements that should not be printed (e.g., print button) */
+            #no-print {
+                display: none;
+            }
+        
+            /* Ensures the content fits within one page and avoids excess pages */
+            .printable-content {
+                transform: scale(0.9);
+                transform-origin: top left;
+                width: 100%;
+                height: 100%;
+            }
+        
+            /* Avoid page breaks inside certain sections */
+            .printable-content * {
+                page-break-inside: avoid;
+            }
+        
+            /* Force a page break before certain elements */
+            .new-page {
+                page-break-before: always;
+            }
+        }
+    </style>
+    <script>
+        function printPreview() {
+            var content = document.querySelector('.printable-content').innerHTML;
+            var printWindow = window.open('', '', 'height=800,width=600');
+            printWindow.document.write('<html><head><title>Print Preview</title>');
+            printWindow.document.write('<style>body { font-family: Arial, sans-serif; }</style>');
+            printWindow.document.write('</head><body>');
+            printWindow.document.write(content);
+            printWindow.document.write('</body></html>');
+            printWindow.document.close();
+            printWindow.print();
+        }
+    </script>
+    <div class="container mt-4">
+        <h1 class="text-center">Preview Application</h1>
+
+        <!-- Print Content: Wrap the printable content in a div with a class for print -->
+        <div class="letter-format border p-4 mt-4 printable-content">
+            <p class="text-center"><img src="https://snscourseware.org/images/sns-arts-logo.png" alt="Smiley face" height="90" width="330"></p>
+            <p class="text-end">{{ user.name }}<br>{{ user.email }}<br>{{ user.mobile_number }}<br>{{ user.department }}</p>
+            <p class="text-start">Date: {{ form.submited_date }}</p>
+
+            <p>To,<br>
+                &nbsp The Principal,<br>
+                &nbsp Dr. SNS Rajalakshmi College of Arts and Science,<br>
+                &nbsp Coimbatore</p>
+
+            <!-- Static Subject with Small Input Field -->
+            <p>
+                <strong>Subject:</strong> Requesting for 
+                {% if form.form_type == "OD Form" %}
+                    On Duty
+                {% elif form.form_type == "Leave Form" %}
+                    Leave
+                {% elif form.form_type == "Permission Form" %}
+                    Permission
+                {% else %}
+                    {{ form.form_type }}
+                {% endif %}
+                - {{ form.subject }}
+            </p>
+
+            <p>Respected Sir/Madam,</p>
+
+            <p>
+                I am writing to formally request a <strong>{{ form.form_type.lower }}</strong> due to the following reason:
+            </p>
+
+            <!-- Display the reason entered by user -->
+            <p><strong>Reason:</strong> {{ form.reason }}</p>
+
+            <!-- Display start and end dates -->
+            <p><strong>Start Date:</strong> {{ form.start_date }}</p>
+            <p><strong>End Date:</strong> {{ form.end_date }}</p>
+
+            <p>I assure you that I will make up for any missed responsibilities and adhere to the required procedures.</p>
+
+            <p>Thank you for your time and consideration.</p>
+
+            <p>Sincerely,</p>
+            <p>{{ user.name }}</p>
+            {% if request.user.is_staff %}
+                {% if form.approval_status == 'Pending' or form.approval_status == 'Approved by Staff' and user.staff.position == 'HOD' or form.approval_status == 'Approved by HOD' and user.staff.position == 'Principal' %}
+                    <a href="{% url 'approve_and_reject_form' form.id form.form_type form.approval_status 'Approve' %}" class="btn btn-success btn-sm">Approve</a>
+                    <a href="{% url 'approve_and_reject_form' form.id form.form_type form.approval_status 'Reject' %}" class="btn btn-danger btn-sm">Reject</a>
+                {% endif %}
+            {% endif %}
+            {% if form.approval_status == 'Approved by Principal' %}
+                <p class="text-end"> {{form.approval_status}} <br>
+                    John Doe,</p>
+            {% endif %}
+        </div>
+
+        <!-- Action buttons for submitting or editing the form -->
+        {% if form.approval_status == 'Approved by Principal' %}
+            <div class="text-center mt-3 mb-5">
+                <div id="no-print">
+                    <button onclick="printPreview()" class="btn btn-success">Print Page</button>
+                </div>
+            </div>
+        {% endif %}
+    </div>
+
+{% endblock %}
